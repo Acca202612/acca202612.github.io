@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Petra Ungrová – účetnictví, mzdy a daně digitálně | accurata.cz</title>
+  <meta name="description" content="Účetní s 30 lety praxe. Bezpapírové účetnictví, mzdy a daně pro malé a střední firmy, digitální oběh dokladů a reporting pro vedení.">
+  <link rel="canonical" href="https://www.accurata.cz/">
+  <meta name="theme-color" content="#1F5C63">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:site_name" content="accurata.cz">
+  <meta property="og:url" content="https://www.accurata.cz/">
+  <meta property="og:title" content="Petra Ungrová – účetnictví, mzdy a daně digitálně">
+  <meta property="og:description" content="Účetní s 30 lety praxe. Bezpapírové účetnictví, mzdy a daně pro malé a střední firmy, digitální oběh dokladů a reporting pro vedení.">
+  <meta property="og:image" content="https://www.accurata.cz/images/nahled-sdileni.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Petra Ungrová, účetní">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="fonts.css?v=1">
+  <link rel="stylesheet" href="style.css?v=9">
+</head>
+<body>
+
+  <!-- Ručně kreslené kresby a filtr „roztřesené linky“ (vizuál Petrolej a malina) -->
+  <svg class="svg-defs" aria-hidden="true">
+    <defs>
+      <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="7"/>
+        <feDisplacementMap in="SourceGraphic" scale="1.6"/>
+      </filter>
+      <symbol id="i-pencil" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 45 L43 15 L51 23 L21 53 Z"/><path d="M13 45 L8 58 L21 53"/><path d="M38 20 L46 28"/><path d="M43 15 L46.5 11.5 C 48 10, 50 10, 51.5 11.5 L54.5 14.5 C 56 16, 56 18, 54.5 19.5 L51 23"/></g></symbol>
+      <symbol id="i-pen" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M23 8 L41 8 L44 30 L32 52 L20 30 Z"/><path d="M21 17 L43 17"/><path d="M32 52 L32 35"/><circle cx="32" cy="31" r="2.6"/><path d="M36 58 C 42 54, 48 59, 56 54"/></g></symbol>
+      <symbol id="i-sheet" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 7 L40 7 L50 17 L50 57 L15 57 Z"/><path d="M40 7 L40 17 L50 17"/><path d="M21 25 L44 25 M21 32 L44 32 M21 39 L37 39"/><path d="M21 49 C 24 44, 26 51, 29 46 C 31 43, 33 50, 37 47 L 44 46"/></g></symbol>
+      <symbol id="i-screen" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="11" width="50" height="32" rx="3"/><path d="M28 43 L26 52 M36 43 L38 52 M19 52 L45 52"/><path d="M14 35 L22 29 L30 32 L40 21 L50 25"/></g></symbol>
+      <symbol id="i-calc" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="15" y="6" width="34" height="52" rx="4"/><rect x="20" y="11" width="24" height="10" rx="1.5"/><path d="M37 16 L41 16"/></g><g fill="currentColor" stroke="none"><circle cx="24" cy="30" r="2.3"/><circle cx="32" cy="30" r="2.3"/><circle cx="40" cy="30" r="2.3"/><circle cx="24" cy="39" r="2.3"/><circle cx="32" cy="39" r="2.3"/><circle cx="40" cy="39" r="2.3"/><circle cx="24" cy="48" r="2.3"/><circle cx="32" cy="48" r="2.3"/><circle cx="40" cy="48" r="2.3"/></g></symbol>
+      <symbol id="i-chart" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 7 L10 55 L57 55"/><rect x="16" y="40" width="7" height="15"/><rect x="28" y="32" width="7" height="23"/><rect x="40" y="22" width="7" height="33"/><path d="M14 33 L25 25 L35 28 L50 12"/><path d="M44 12 L50 12 L50 18"/></g></symbol>
+      <symbol id="i-growth" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 7 L10 55 L57 55"/><path d="M15 47 L25 39 L33 42 L44 27"/><path d="M44 27 C 46 21, 48 17, 50 11"/><path d="M48 17 C 42 15, 40 11, 41 6 C 46 7, 49 11, 48 17 Z"/><path d="M49 21 C 54 21, 58 18, 59 13 C 54 13, 50 16, 49 21 Z"/></g></symbol>
+      <symbol id="s-spike" viewBox="0 0 90 40"><path d="M0 20 L28 20 L34 12 L40 20 L46 20 L52 3 L58 37 L63 20 L90 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="s-leafend" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 20 C 10 20, 18 18, 24 12"/><path d="M24 12 C 22 5, 27 1, 34 1 C 34 8, 30 12, 24 12 Z"/><path d="M15 19 C 19 26, 26 28, 32 25 C 29 20, 22 17, 15 19 Z"/></g></symbol>
+    </defs>
+  </svg>
+
+  <!-- ===== Hlavička a menu ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#uvod" class="logo" aria-label="accurata – na začátek stránky">
+        <span class="logo-mark">a</span>
+        <span class="logo-text">accurata<span class="logo-dot">.cz</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="hlavni-menu" aria-label="Otevřít menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="hlavni-menu" class="main-nav" aria-label="Hlavní menu">
+        <ul>
+          <li><a href="#jak-pracuji">Jak pracujeme</a></li>
+          <li><a href="#sluzby">Služby</a></li>
+          <li><a href="#nastroje">Nástroje</a></li>
+          <li><a href="#tipy">Tipy</a></li>
+          <li><a href="#reference">Zkušenosti</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== 1. Úvod ===== -->
+    <section id="uvod" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <div class="ekg" aria-label="Účetnictví, mzdy, daně">
+            <span class="fl"></span>
+            <svg class="sp" viewBox="0 0 90 40" aria-hidden="true"><use href="#s-spike"/></svg>
+            <span class="tx">účetnictví · mzdy · daně</span>
+            <span class="fl"></span>
+            <svg class="le" viewBox="0 0 40 40" aria-hidden="true"><use href="#s-leafend"/></svg>
+          </div>
+          <h1>Od dokladu k&nbsp;přehledu. Digitálně a&nbsp;s&nbsp;kontrolou.</h1>
+          <p class="lead">Jsem Petra Ungrová, účetní s&nbsp;30 lety praxe. Se svým týmem vaší firmě nastavím bezpapírový sběr a&nbsp;zpracování dokladů i&nbsp;reporting, díky kterému vám data svítí na cestu.</p>
+          <div class="hero-actions">
+            <a href="mailto:petra.ungrova@accurata.cz" class="btn btn-primary js-cta">Domluvit úvodní analýzu</a>
+            <p class="hero-note">Úvodní konzultace je zdarma.</p>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <picture>
+            <source srcset="images/petra.webp" type="image/webp">
+            <img src="images/petra.jpg" alt="Petra Ungrová – portrét" width="380" height="337">
+          </picture>
+          <figcaption class="badge">
+            <strong>30 let</strong>
+            <span>praxe v&nbsp;účetnictví</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== 2. Jak pracuji ===== -->
+    <section id="jak-pracuji" class="section section-green">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Jak pracujeme</p>
+          <h2>Bezpapírově, ve čtyřech krocích</h2>
+          <p>Po společné analýze najdeme pro vaše data nejkratší cestu do účetnictví. Z&nbsp;účetnictví se k&nbsp;vám vracejí jako srozumitelné výstupy.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num">1</span>
+            <div class="step-icon" aria-hidden="true">
+              <svg class="hand" viewBox="0 0 64 64"><use href="#i-sheet"/></svg>
+            </div>
+            <h3>Sběr dokladů</h3>
+            <p>Doklady posíláte e-mailem, fotíte mobilem nebo je sbíráme automaticky. Šanony a&nbsp;nošení papírů odpadají.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">2</span>
+            <div class="step-icon" aria-hidden="true">
+              <svg class="hand" viewBox="0 0 64 64"><use href="#i-screen"/></svg>
+            </div>
+            <h3>Zpracování</h3>
+            <p>E-doklady (třeba ve formátu ISDOC) načítáme do účetnictví rovnou, údaje z&nbsp;PDF a&nbsp;fotek vytěžujeme automaticky. Na doklady, které se vytěžit nedají, připravujeme vlastní převody. Účetnictví je tak rychleji hotové a&nbsp;s&nbsp;menším rizikem chyb.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">3</span>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9"/><path d="M10 13h4"/></svg>
+            </div>
+            <h3>Archivace</h3>
+            <p>Každý doklad je uložený elektronicky a&nbsp;dohledáte ho během pár vteřin, při kontrole z&nbsp;úřadu i&nbsp;při běžném dotazu.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">4</span>
+            <div class="step-icon" aria-hidden="true">
+              <svg class="hand" viewBox="0 0 64 64"><use href="#i-chart"/></svg>
+            </div>
+            <h3>Reporting pro vedení</h3>
+            <p>Pravidelné přehledy ukazují, jak firma hospodaří, a&nbsp;pomáhají vám plánovat, co bude nebo by mohlo být.</p>
+          </li>
+        </ol>
+
+        <div class="callout reveal">
+          <div class="callout-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+          </div>
+          <p><strong>Nastavením to nekončí.</strong> Systém po spuštění průběžně kontrolujeme a&nbsp;hlídáme termíny, návaznosti i&nbsp;to, aby doklady opravdu doputovaly tam, kam mají.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. Služby ===== -->
+    <section id="sluzby" class="section">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Služby</p>
+          <h2>Co pro vás uděláme</h2>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg class="hand" viewBox="0 0 64 64"><use href="#i-pencil"/></svg>
+            </div>
+            <h3>Účetnictví</h3>
+            <p>Vedení účetnictví pro firmy i&nbsp;podnikatele – od zaúčtování dokladů po účetní závěrku.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M17 11a3 3 0 1 0-1-5.8M21.5 20a5.5 5.5 0 0 0-4-5.3"/></svg>
+            </div>
+            <h3>Mzdy</h3>
+            <p>Mzdová agenda včetně komunikace s&nbsp;úřady, pojišťovnami a&nbsp;správou sociálního zabezpečení.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg class="hand" viewBox="0 0 64 64"><use href="#i-pen"/></svg>
+            </div>
+            <h3>Daňová přiznání</h3>
+            <p>Příprava podkladů pro přiznání k&nbsp;dani z&nbsp;příjmů. Pomůžeme s&nbsp;orientací v&nbsp;daňové soustavě a&nbsp;s&nbsp;optimalizací povinností, spolupracujeme s&nbsp;daňovými poradci.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg class="hand" viewBox="0 0 64 64"><use href="#i-calc"/></svg>
+            </div>
+            <h3>Automatizace a&nbsp;digitalizace</h3>
+            <p>Účetnictví bezpapírově. Po společné analýze zavedeme procesy, které zkrátí a&nbsp;zjednoduší cestu dokladu do účetnictví.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg class="hand" viewBox="0 0 64 64"><use href="#i-growth"/></svg>
+            </div>
+            <h3>Analýzy a&nbsp;reporting</h3>
+            <p>Nastavíme účetnictví tak, aby bylo užitečným zdrojem pro analýzy, a&nbsp;pomůžeme vybrat vhodné nástroje pro reporting.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg>
+            </div>
+            <h3>Konzultace</h3>
+            <p>Organizace účetnictví, oběh dokladů a&nbsp;jejich náležitosti, vnitřní směrnice nebo příprava podkladů pro audit.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. Nástroje ===== -->
+    <section id="nastroje" class="section section-soft">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Nástroje</p>
+          <h2>S&nbsp;čím pracujeme a&nbsp;co vám to přinese</h2>
+          <p>Nástroje vybíráme podle vaší firmy. Pravidelně testujeme nové možnosti a&nbsp;vzděláváme se, aby účetnictví zabralo vám i&nbsp;nám méně času.</p>
+        </header>
+
+        <div class="tools">
+          <article class="tool reveal">
+            <div class="tool-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+            </div>
+            <div>
+              <h3>Pohoda <span class="pill">15+ let</span></h3>
+              <p>Účetní systém, který známe do detailu. Pro vás to znamená spolehlivé výstupy a&nbsp;rychlé řešení i&nbsp;nestandardních situací.</p>
+            </div>
+          </article>
+          <article class="tool reveal">
+            <div class="tool-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16.5a3.4 3.4 0 0 1 6.4 0"/><path d="M14.5 10h4M14.5 13.5h3"/></svg>
+            </div>
+            <div>
+              <h3>Pamica</h3>
+              <p>Personální a&nbsp;mzdový systém, ve kterém zpracováváme mzdy. Výplatní pásky, evidence zaměstnanců i&nbsp;podání na úřady vznikají na jednom místě.</p>
+            </div>
+          </article>
+          <article class="tool reveal">
+            <div class="tool-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></svg>
+            </div>
+            <div>
+              <h3>Evala <span class="pill">novinka</span></h3>
+              <p>Online účetní systém. Předávání dokladů, jejich zpracování, účetnictví, reporty i&nbsp;komunikace s&nbsp;účetní na jednom místě.</p>
+            </div>
+          </article>
+          <article class="tool reveal">
+            <div class="tool-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2"/><path d="M8 9h8M8 12h8M8 15h5"/></svg>
+            </div>
+            <div>
+              <h3>Digitoo</h3>
+              <p>Vytěžování dokladů pomocí umělé inteligence. Faktury se nepřepisují ručně, a&nbsp;proto jsou v&nbsp;účetnictví dřív a&nbsp;bez překlepů.</p>
+            </div>
+          </article>
+          <article class="tool reveal">
+            <div class="tool-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="m7 13 3-3 2.5 2.5L17 8"/></svg>
+            </div>
+            <div>
+              <h3>Taxy</h3>
+              <p>Vytěžování dokladů, klientský portál a&nbsp;reporty v&nbsp;jednom. Doklady pošlete z&nbsp;mobilu nebo e-mailem, vidíte, co už je předáno, a&nbsp;máte po ruce finanční přehledy o&nbsp;své firmě.</p>
+            </div>
+          </article>
+          <article class="tool reveal">
+            <div class="tool-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 7 4 12l5 5M15 7l5 5-5 5"/></svg>
+            </div>
+            <div>
+              <h3>Napojení bank a&nbsp;systémů</h3>
+              <p>Banku, e-shop, fakturační či docházkový systém propojíme s&nbsp;účetnictvím standardní cestou přes API nebo XML. Data tečou sama a&nbsp;vy nic nepřeposíláte.</p>
+            </div>
+          </article>
+          <article class="tool reveal">
+            <div class="tool-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.5-9A6 6 0 0 1 18 8a4 4 0 0 1 0 8h-1"/><path d="m9 15 3-3 3 3M12 12v9"/></svg>
+            </div>
+            <div>
+              <h3>Elektronická archivace</h3>
+              <p>Doklady bezpečně uložené v&nbsp;cloudu podle zákonných lhůt. Máte k&nbsp;nim přístup kdykoli a&nbsp;odkudkoli.</p>
+            </div>
+          </article>
+          <article class="tool reveal">
+            <div class="tool-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+            </div>
+            <div>
+              <h3>Řešení na míru</h3>
+              <p>Když hotové napojení neexistuje, připravíme vlastní. Přehledy z&nbsp;platebních terminálů, Amazonu či Stripe, naskenované mzdové podklady nebo docházku v&nbsp;Excelu převedeme do Pohody automaticky. Doklady a&nbsp;výpisy z&nbsp;e-mailu se samy třídí a&nbsp;ukládají tam, kam patří. Ke každému přenosu vzniká kontrolní přehled.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4b. Tipy z praxe (data v tipy.js, generuje se ze zásobníku Tipy_zasobnik.xlsx) ===== -->
+    <section id="tipy" class="section section-green">
+      <div class="container tipy-inner">
+        <header class="section-head tipy-head">
+          <p class="eyebrow">Tipy z&nbsp;praxe</p>
+          <h2>Drobnosti, které ušetří čas vám i&nbsp;účetní</h2>
+          <p>Krátké rady k&nbsp;dokladům, bance a&nbsp;datovým schránkám. Technické tipy i&nbsp;zkušenosti z&nbsp;každodenní práce s&nbsp;klienty.</p>
+          <p class="hand-note">Listujte, nebo si tip v&nbsp;klidu přečtěte</p>
+        </header>
+
+        <div class="tip-card" aria-roledescription="karusel" aria-label="Účetní tipy">
+          <div class="tc-head">
+            <div>
+              <h3>Účetní tipy od Petry</h3>
+              <p>Technika i&nbsp;každodenní provoz</p>
+            </div>
+            <span class="tc-counter" id="tipCounter">1 / 8</span>
+          </div>
+          <div class="tc-filters" role="group" aria-label="Druh tipů">
+            <button class="tc-chip" type="button" data-f="all" aria-pressed="true">Vše</button>
+            <button class="tc-chip" type="button" data-f="Technika" aria-pressed="false">Technika</button>
+            <button class="tc-chip" type="button" data-f="Provoz" aria-pressed="false">Provoz</button>
+          </div>
+          <div class="tc-body" id="tipBody" aria-live="polite"></div>
+          <div class="tc-progress" aria-hidden="true"><span id="tipBar"></span></div>
+          <div class="tc-foot">
+            <div class="tc-actions">
+              <button class="tc-btn" type="button" id="tipPause"></button>
+              <button class="tc-btn tc-btn-main" type="button" id="tipMore">Celý tip
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </button>
+            </div>
+            <div class="tc-nav">
+              <button class="tc-round" type="button" id="tipPrev" aria-label="Předchozí tip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18 9 12l6-6"/></svg>
+              </button>
+              <button class="tc-round" type="button" id="tipNext" aria-label="Další tip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Delší verze tipu (odkaz accurata.cz/#tip-<id> ji otevře rovnou) -->
+    <dialog class="tip-dialog" id="tipDialog" aria-labelledby="tipDialogTitle">
+      <article class="tip-article" id="tipArticle"></article>
+    </dialog>
+
+    <!-- ===== 5. Reference a zkušenosti ===== -->
+    <section id="reference" class="section">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Reference a&nbsp;zkušenosti</p>
+          <h2>Třicet let v&nbsp;účetnictví</h2>
+          <p>Od korporátní účtárny po vlastní praxi, s&nbsp;každým rokem víc digitálně.</p>
+        </header>
+
+        <ol class="timeline">
+          <li class="reveal">
+            <span class="tl-year">1997</span>
+            <div class="tl-body">
+              <h3>Philips Česká republika</h3>
+              <p>Finanční oddělení mezinárodní firmy.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="tl-year">1999</span>
+            <div class="tl-body">
+              <h3>První manažerská role</h3>
+              <p>Řízení účtárny pro střední a&nbsp;východní Evropu.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="tl-year">2001</span>
+            <div class="tl-body">
+              <h3>Vlastní praxe</h3>
+              <p>Samostatné vedení účetnictví pro firmy a&nbsp;podnikatele (živnostenský list mám od roku 1994).</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="tl-year">2016</span>
+            <div class="tl-body">
+              <h3>Založení accurata.cz s.r.o.</h3>
+              <p>Účetní kancelář s&nbsp;týmem spolupracovníků.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="tl-year">od 2020</span>
+            <div class="tl-body">
+              <h3>Automatizace a&nbsp;vytěžování dokladů</h3>
+              <p>Bezpapírové zpracování, vytěžování dokladů a&nbsp;napojení přes API a&nbsp;XML.</p>
+            </div>
+          </li>
+        </ol>
+
+        <h3 class="sub-head">Co říkají klienti</h3>
+        <div class="testimonials">
+          <figure class="testimonial testimonial--featured reveal">
+            <blockquote>
+              <p>Petra nám od roku 2015 vede účetnictví několika firem. Doklady zpracováváme digitálně přes Digitoo – jen je nahrajeme a&nbsp;Petra se postará o&nbsp;zbytek. Pravidelně dostáváme zpracované reporty a&nbsp;máme tak jasný a&nbsp;aktuální přehled o&nbsp;hospodaření našich společností.</p>
+              <p>Petra je mimořádně spolehlivá, pečlivá, rychlá a&nbsp;profesionální. Oceňujeme zejména její osobní a&nbsp;proaktivní přístup, samostatnost, flexibilitu a&nbsp;ochotu řešit záležitosti i&nbsp;nad rámec svých běžných povinností. Dokáže předvídat možné komplikace, včas nás upozornit na důležité skutečnosti a&nbsp;aktivně hledat ta nejlepší řešení. Její práce nám šetří nejen čas, ale především nám dává jistotu, že je o&nbsp;naše účetnictví vždy postaráno.</p>
+              <p>Za více než deset let spolupráce se pro nás Petra stala nepostradatelným a&nbsp;důvěryhodným partnerem. Její práce si velmi vážíme, jsme s&nbsp;ní maximálně spokojeni a&nbsp;bez jakýchkoliv výhrad ji můžeme doporučit každému, kdo hledá skutečně kvalitní a&nbsp;spolehlivou účetní.</p>
+            </blockquote>
+            <figcaption>Helena Vladyková, spolumajitelka realitních společností</figcaption>
+          </figure>
+          <figure class="testimonial reveal">
+            <blockquote>S&nbsp;Petrou a&nbsp;accurata.cz spolupracuji od roku 2022, a&nbsp;když jsem zakládal novou firmu, bylo jasné, že účetnictví pojedeme od prvního dne digitálně. Pro běžný provoz je to zásadní zlepšení – když se potřebuju k&nbsp;nějaké účtence vrátit, mám ji dohledanou za pár sekund. Digitalizaci doporučuju každému.</blockquote>
+            <figcaption>Pavel Křížek, jednatel, Avri Core s.r.o.</figcaption>
+          </figure>
+          <figure class="testimonial reveal">
+            <blockquote>Spolupráce s&nbsp;firmou accurata.cz a&nbsp;přechod na elektronické doklady pro nás znamenaly velký posun. Největším přínosem digitalizace je pro mě to, že máme účetní data a&nbsp;finanční výsledky k&nbsp;dispozici průběžně a&nbsp;nemusíme čekat na zpracování až po skončení měsíce. Velmi mi také vyhovuje, že mám k&nbsp;jakémukoliv dokladu přístup odkudkoliv a&nbsp;kdykoliv, stačí mi k&nbsp;tomu jen internet. Celý přechod na digitál byl s&nbsp;accurata.cz mnohem snazší, než jsme čekali, a&nbsp;dnes už si nedokážeme představit, že bychom to dělali postaru.</blockquote>
+            <figcaption>Jiří Hokeš, jednatel, Kompetenční servis, s.r.o.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. Kontakt ===== -->
+    <section id="kontakt" class="section section-green">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Kontakt</p>
+          <h2>Domluvme si úvodní analýzu</h2>
+          <p>Každá firma je jiná, proto ji nejdřív chci poznat. Na úvodní schůzce společně projdeme:</p>
+        </header>
+
+        <ol class="meeting">
+          <li class="reveal">
+            <span class="meeting-num">1</span>
+            <h3>Analýza potřeb</h3>
+            <p>Jak dnes doklady vznikají, kudy putují a&nbsp;jaké informace pro řízení firmy potřebujete.</p>
+          </li>
+          <li class="reveal">
+            <span class="meeting-num">2</span>
+            <h3>Návrh systému</h3>
+            <p>Navrhnu sběr, zpracování a&nbsp;archivaci dokladů i&nbsp;reporting na míru vaší firmě.</p>
+          </li>
+          <li class="reveal">
+            <span class="meeting-num">3</span>
+            <h3>Cenová nabídka</h3>
+            <p>Dostanete konkrétní nabídku podle rozsahu spolupráce, bez předem daných balíčků.</p>
+          </li>
+        </ol>
+
+        <div class="contact-box reveal">
+          <div class="contact-cta">
+            <p class="hand-note">Ozvěte se, ráda vaši firmu poznám.</p>
+            <ul class="price-list">
+              <li><strong>Úvodní konzultace je zdarma</strong></li>
+              <li>Jednorázová konzultace 1&nbsp;500&nbsp;Kč/hod</li>
+              <li>Nejsem plátce DPH</li>
+            </ul>
+            <a href="mailto:petra.ungrova@accurata.cz" class="btn btn-primary js-cta">Domluvit úvodní analýzu</a>
+            <p class="small">Tlačítko otevře e-mail s&nbsp;předvyplněnou osnovou. Stačí doplnit pár údajů o&nbsp;vaší firmě.</p>
+          </div>
+
+          <ul class="contact-list">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              <a href="mailto:petra.ungrova@accurata.cz">petra.ungrova@accurata.cz</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>
+              <a href="tel:+420604300222">+420 604 300 222</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+              <a href="https://www.linkedin.com/in/petra-ungrov%C3%A1-1653857/" target="_blank" rel="noopener">LinkedIn</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              <span>accurata.cz s.r.o.<br>Vejvanovského 1611/18<br>149 00 Praha 4 – Chodov<br>IČ 05485517</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p><strong>accurata.cz s.r.o.</strong> · Petra Ungrová · IČ 05485517</p>
+        <p class="footer-reg">Zapsaná v&nbsp;obchodním rejstříku vedeném Městským soudem v&nbsp;Praze, spisová značka C&nbsp;264449</p>
+      </div>
+      <p>© <span id="rok">2026</span> accurata.cz s.r.o.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="tipy.js"></script>
+</body>
+</html>
